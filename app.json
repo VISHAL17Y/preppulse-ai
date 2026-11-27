@@ -1,0 +1,57 @@
+{
+  "expo": {
+    "name": "PrepPulse AI",
+    "slug": "preppulse-ai",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "userInterfaceStyle": "dark",
+    "splash": {
+      "image": "./assets/icon.png",
+      "backgroundColor": "#0A0A0F",
+      "resizeMode": "contain"
+    },
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "com.preppulse.ai",
+      "icon": "./assets/icon.png",
+      "infoPlist": {
+        "NSMicrophoneUsageDescription": "Allow PrepPulse AI to record your voice answers during mock interviews."
+      }
+    },
+    "android": {
+      "package": "com.preppulse.ai",
+      "adaptiveIcon": {
+        "foregroundImage": "./assets/adaptive-icon.png",
+        "backgroundColor": "#0A0A0F"
+      },
+      "permissions": [
+        "android.permission.RECORD_AUDIO",
+        "android.permission.MODIFY_AUDIO_SETTINGS"
+      ]
+    },
+    "web": {
+      "bundler": "metro",
+      "output": "static"
+    },
+    "plugins": [
+      "expo-router",
+      "expo-asset",
+      [
+        "expo-av",
+        {
+          "microphonePermission": "Allow PrepPulse AI to record your voice answers during mock interviews."
+        }
+      ]
+    ],
+    "scheme": "preppulse",
+    "extra": {
+      "router": {
+        "origin": false
+      },
+      "eas": {
+        "projectId": "ba2cd50d-d0cc-43da-8a86-755106a3f5be"
+      }
+    }
+  }
+}
